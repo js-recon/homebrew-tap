@@ -1,8 +1,8 @@
 class JsReconAlpha < Formula
   desc "JavaScript recon tool for API mapping and client-side security analysis"
   homepage "https://js-recon.io"
-  url "https://registry.npmjs.org/@js-recon/js-recon/-/js-recon-2.1.0-alpha.8.tgz"
-  sha256 "7c453c2804ea913312e92eacd5259148429d2ca065c082dc74f497161b6cfe3a"
+  url "https://registry.npmjs.org/@js-recon/js-recon/-/js-recon-2.1.0-alpha.9.tgz"
+  sha256 "68b41d909efc702d95b84112e8158cce2bc928bf5e6f56e013aec9d4851d6664"
   license "MIT"
 
   livecheck do
